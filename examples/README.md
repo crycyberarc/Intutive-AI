@@ -20,7 +20,7 @@ The common interval is **(0.8881527768721684, 0.8886751206858325]**. It contains
 
 ![Input, box distance, row and column counts, predicates and predicted grid](logic.png)
 
-For each pixel the solver computes the foreground count in its row (R) and its column (C). It also computes edge distance E inside the bounding box of the blue group, with −1 outside. The figure shows the feature values and the masks from the accepted predicates.
+For each pixel the solver computes the foreground count in its row (R) and its column (C). It also computes edge distance E inside the bounding box of an input colour group, with −1 outside. In this task, the red input pixels form that group. The figure shows the feature values and the masks from the accepted predicates.
 
 It tests comparisons as candidate predicates. Bounded conjunction search can combine literals within a clause, and the coverage procedure can combine clauses with OR. In this task, all accepted clauses contain one literal. The solver paints blue (1) where E ≥ 1 and red (2) where R = 1 or C = 1. The two colour selections do not conflict. Complexity is **8.25**, from 7.5 + 0.25 × 3.
 

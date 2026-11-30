@@ -47,7 +47,7 @@ The [three worked examples](examples/README.md) show actual intermediate arrays 
 | ARC task | Discovered rule | Complexity |
 |---|---|---:|
 | `e88171ec` | Threshold a Gaussian foreground field at 0.8884139487790005 and paint the selected pixels azure. | 5.90 |
-| `21f83797` | Paint the blue bounding-box interior blue. Paint rows or columns with foreground count one red. | 8.25 |
+| `21f83797` | Paint the interior of the box around the red input pixels blue. Paint rows or columns with foreground count one red. | 8.25 |
 | `c7d4e6ad` | Select grey cells and assign each the first foreground colour in its row. | 8.05 |
 
 ## Archived ARC-AGI-1 public results
