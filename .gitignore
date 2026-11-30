@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+/data/audit/
+/data/evaluation/
+/data/training/
+/data/validation/
+/results/fresh/
