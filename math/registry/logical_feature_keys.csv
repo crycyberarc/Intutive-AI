@@ -1,0 +1,476 @@
+id,key,source
+1,'color',logic.py:features
+2,'background',logic.py:features
+3,'frequency',logic.py:features
+4,'freq_rank',logic.py:features
+5,'r',logic.py:features
+6,'c',logic.py:features
+7,'rrev',logic.py:features
+8,'crev',logic.py:features
+9,'rp',logic.py:features
+10,'cp',logic.py:features
+11,'sp',logic.py:features
+12,'diag',logic.py:features
+13,'anti',logic.py:features
+14,'edge',logic.py:features
+15,"('neighbor', 0, 1)",logic.py:features
+16,"('same', 0, 1)",logic.py:features
+17,"('neighbor', 0, -1)",logic.py:features
+18,"('same', 0, -1)",logic.py:features
+19,"('neighbor', 1, 0)",logic.py:features
+20,"('same', 1, 0)",logic.py:features
+21,"('neighbor', -1, 0)",logic.py:features
+22,"('same', -1, 0)",logic.py:features
+23,"('neighbor', 1, 1)",logic.py:features
+24,"('same', 1, 1)",logic.py:features
+25,"('neighbor', -1, -1)",logic.py:features
+26,"('same', -1, -1)",logic.py:features
+27,"('neighbor', 1, -1)",logic.py:features
+28,"('same', 1, -1)",logic.py:features
+29,"('neighbor', -1, 1)",logic.py:features
+30,"('same', -1, 1)",logic.py:features
+31,"('neighbor', 0, 2)",logic.py:features
+32,"('same', 0, 2)",logic.py:features
+33,"('neighbor', 0, -2)",logic.py:features
+34,"('same', 0, -2)",logic.py:features
+35,"('neighbor', 2, 0)",logic.py:features
+36,"('same', 2, 0)",logic.py:features
+37,"('neighbor', -2, 0)",logic.py:features
+38,"('same', -2, 0)",logic.py:features
+39,"('neighbor', 2, 2)",logic.py:features
+40,"('same', 2, 2)",logic.py:features
+41,"('neighbor', -2, -2)",logic.py:features
+42,"('same', -2, -2)",logic.py:features
+43,"('neighbor', 2, -2)",logic.py:features
+44,"('same', 2, -2)",logic.py:features
+45,"('neighbor', -2, 2)",logic.py:features
+46,"('same', -2, 2)",logic.py:features
+47,"('fg', 'seed')",logic.py:features
+48,"('fg', 'rowcount')",logic.py:features
+49,"('fg', 'colcount')",logic.py:features
+50,"('fg', 'dist')",logic.py:features
+51,"('fg', 'cheb')",logic.py:features
+52,"('fg', 'forward', 0)",logic.py:features
+53,"('fg', 'backward', 0)",logic.py:features
+54,"('fg', 'between', 0)",logic.py:features
+55,"('fg', 'forward', 1)",logic.py:features
+56,"('fg', 'backward', 1)",logic.py:features
+57,"('fg', 'between', 1)",logic.py:features
+58,"('fg', 'hole')",logic.py:features
+59,"('fg', 'depth')",logic.py:features
+60,"('rare', 'seed')",logic.py:features
+61,"('rare', 'rowcount')",logic.py:features
+62,"('rare', 'colcount')",logic.py:features
+63,"('rare', 'dist')",logic.py:features
+64,"('rare', 'cheb')",logic.py:features
+65,"('rare', 'forward', 0)",logic.py:features
+66,"('rare', 'backward', 0)",logic.py:features
+67,"('rare', 'between', 0)",logic.py:features
+68,"('rare', 'forward', 1)",logic.py:features
+69,"('rare', 'backward', 1)",logic.py:features
+70,"('rare', 'between', 1)",logic.py:features
+71,"('rare', 'hole')",logic.py:features
+72,"('rare', 'depth')",logic.py:features
+73,"('common', 'seed')",logic.py:features
+74,"('common', 'rowcount')",logic.py:features
+75,"('common', 'colcount')",logic.py:features
+76,"('common', 'dist')",logic.py:features
+77,"('common', 'cheb')",logic.py:features
+78,"('common', 'forward', 0)",logic.py:features
+79,"('common', 'backward', 0)",logic.py:features
+80,"('common', 'between', 0)",logic.py:features
+81,"('common', 'forward', 1)",logic.py:features
+82,"('common', 'backward', 1)",logic.py:features
+83,"('common', 'between', 1)",logic.py:features
+84,"('common', 'hole')",logic.py:features
+85,"('common', 'depth')",logic.py:features
+86,"(0, 'seed')",logic.py:features
+87,"(0, 'rowcount')",logic.py:features
+88,"(0, 'colcount')",logic.py:features
+89,"(0, 'dist')",logic.py:features
+90,"(0, 'cheb')",logic.py:features
+91,"(0, 'forward', 0)",logic.py:features
+92,"(0, 'backward', 0)",logic.py:features
+93,"(0, 'between', 0)",logic.py:features
+94,"(0, 'forward', 1)",logic.py:features
+95,"(0, 'backward', 1)",logic.py:features
+96,"(0, 'between', 1)",logic.py:features
+97,"(0, 'hole')",logic.py:features
+98,"(0, 'depth')",logic.py:features
+99,"(1, 'seed')",logic.py:features
+100,"(1, 'rowcount')",logic.py:features
+101,"(1, 'colcount')",logic.py:features
+102,"(1, 'dist')",logic.py:features
+103,"(1, 'cheb')",logic.py:features
+104,"(1, 'forward', 0)",logic.py:features
+105,"(1, 'backward', 0)",logic.py:features
+106,"(1, 'between', 0)",logic.py:features
+107,"(1, 'forward', 1)",logic.py:features
+108,"(1, 'backward', 1)",logic.py:features
+109,"(1, 'between', 1)",logic.py:features
+110,"(1, 'hole')",logic.py:features
+111,"(1, 'depth')",logic.py:features
+112,"(2, 'seed')",logic.py:features
+113,"(2, 'rowcount')",logic.py:features
+114,"(2, 'colcount')",logic.py:features
+115,"(2, 'dist')",logic.py:features
+116,"(2, 'cheb')",logic.py:features
+117,"(2, 'forward', 0)",logic.py:features
+118,"(2, 'backward', 0)",logic.py:features
+119,"(2, 'between', 0)",logic.py:features
+120,"(2, 'forward', 1)",logic.py:features
+121,"(2, 'backward', 1)",logic.py:features
+122,"(2, 'between', 1)",logic.py:features
+123,"(2, 'hole')",logic.py:features
+124,"(2, 'depth')",logic.py:features
+125,"(3, 'seed')",logic.py:features
+126,"(3, 'rowcount')",logic.py:features
+127,"(3, 'colcount')",logic.py:features
+128,"(3, 'dist')",logic.py:features
+129,"(3, 'cheb')",logic.py:features
+130,"(3, 'forward', 0)",logic.py:features
+131,"(3, 'backward', 0)",logic.py:features
+132,"(3, 'between', 0)",logic.py:features
+133,"(3, 'forward', 1)",logic.py:features
+134,"(3, 'backward', 1)",logic.py:features
+135,"(3, 'between', 1)",logic.py:features
+136,"(3, 'hole')",logic.py:features
+137,"(3, 'depth')",logic.py:features
+138,"(4, 'seed')",logic.py:features
+139,"(4, 'rowcount')",logic.py:features
+140,"(4, 'colcount')",logic.py:features
+141,"(4, 'dist')",logic.py:features
+142,"(4, 'cheb')",logic.py:features
+143,"(4, 'forward', 0)",logic.py:features
+144,"(4, 'backward', 0)",logic.py:features
+145,"(4, 'between', 0)",logic.py:features
+146,"(4, 'forward', 1)",logic.py:features
+147,"(4, 'backward', 1)",logic.py:features
+148,"(4, 'between', 1)",logic.py:features
+149,"(4, 'hole')",logic.py:features
+150,"(4, 'depth')",logic.py:features
+151,"(5, 'seed')",logic.py:features
+152,"(5, 'rowcount')",logic.py:features
+153,"(5, 'colcount')",logic.py:features
+154,"(5, 'dist')",logic.py:features
+155,"(5, 'cheb')",logic.py:features
+156,"(5, 'forward', 0)",logic.py:features
+157,"(5, 'backward', 0)",logic.py:features
+158,"(5, 'between', 0)",logic.py:features
+159,"(5, 'forward', 1)",logic.py:features
+160,"(5, 'backward', 1)",logic.py:features
+161,"(5, 'between', 1)",logic.py:features
+162,"(5, 'hole')",logic.py:features
+163,"(5, 'depth')",logic.py:features
+164,"(6, 'seed')",logic.py:features
+165,"(6, 'rowcount')",logic.py:features
+166,"(6, 'colcount')",logic.py:features
+167,"(6, 'dist')",logic.py:features
+168,"(6, 'cheb')",logic.py:features
+169,"(6, 'forward', 0)",logic.py:features
+170,"(6, 'backward', 0)",logic.py:features
+171,"(6, 'between', 0)",logic.py:features
+172,"(6, 'forward', 1)",logic.py:features
+173,"(6, 'backward', 1)",logic.py:features
+174,"(6, 'between', 1)",logic.py:features
+175,"(6, 'hole')",logic.py:features
+176,"(6, 'depth')",logic.py:features
+177,"(7, 'seed')",logic.py:features
+178,"(7, 'rowcount')",logic.py:features
+179,"(7, 'colcount')",logic.py:features
+180,"(7, 'dist')",logic.py:features
+181,"(7, 'cheb')",logic.py:features
+182,"(7, 'forward', 0)",logic.py:features
+183,"(7, 'backward', 0)",logic.py:features
+184,"(7, 'between', 0)",logic.py:features
+185,"(7, 'forward', 1)",logic.py:features
+186,"(7, 'backward', 1)",logic.py:features
+187,"(7, 'between', 1)",logic.py:features
+188,"(7, 'hole')",logic.py:features
+189,"(7, 'depth')",logic.py:features
+190,"(8, 'seed')",logic.py:features
+191,"(8, 'rowcount')",logic.py:features
+192,"(8, 'colcount')",logic.py:features
+193,"(8, 'dist')",logic.py:features
+194,"(8, 'cheb')",logic.py:features
+195,"(8, 'forward', 0)",logic.py:features
+196,"(8, 'backward', 0)",logic.py:features
+197,"(8, 'between', 0)",logic.py:features
+198,"(8, 'forward', 1)",logic.py:features
+199,"(8, 'backward', 1)",logic.py:features
+200,"(8, 'between', 1)",logic.py:features
+201,"(8, 'hole')",logic.py:features
+202,"(8, 'depth')",logic.py:features
+203,"(9, 'seed')",logic.py:features
+204,"(9, 'rowcount')",logic.py:features
+205,"(9, 'colcount')",logic.py:features
+206,"(9, 'dist')",logic.py:features
+207,"(9, 'cheb')",logic.py:features
+208,"(9, 'forward', 0)",logic.py:features
+209,"(9, 'backward', 0)",logic.py:features
+210,"(9, 'between', 0)",logic.py:features
+211,"(9, 'forward', 1)",logic.py:features
+212,"(9, 'backward', 1)",logic.py:features
+213,"(9, 'between', 1)",logic.py:features
+214,"(9, 'hole')",logic.py:features
+215,"(9, 'depth')",logic.py:features
+216,"(('colors', 1, 0), 'mask', 'area')",logic.py:features
+217,"(('colors', 1, 0), 'mask', 'height')",logic.py:features
+218,"(('colors', 1, 0), 'mask', 'width')",logic.py:features
+219,"(('colors', 1, 0), 'mask', 'holes')",logic.py:features
+220,"(('colors', 1, 0), 'mask', 'shape_freq')",logic.py:features
+221,"(('colors', 1, 0), 'mask', 'color_freq')",logic.py:features
+222,"(('colors', 1, 0), 'mask', 'degree')",logic.py:features
+223,"(('colors', 1, 0), 'mask', 'row_degree')",logic.py:features
+224,"(('colors', 1, 0), 'mask', 'col_degree')",logic.py:features
+225,"(('colors', 1, 0), 'mask', 'color_count')",logic.py:features
+226,"(('colors', 1, 0), 'mask', 'area_rank')",logic.py:features
+227,"(('colors', 1, 0), 'mask', 'width_rank')",logic.py:features
+228,"(('colors', 1, 0), 'mask', 'height_rank')",logic.py:features
+229,"(('colors', 1, 0), 'mask', 'area_max')",logic.py:features
+230,"(('colors', 1, 0), 'mask', 'area_min')",logic.py:features
+231,"(('colors', 1, 0), 'mask', 'top')",logic.py:features
+232,"(('colors', 1, 0), 'mask', 'left')",logic.py:features
+233,"(('colors', 1, 0), 'mask', 'bottom')",logic.py:features
+234,"(('colors', 1, 0), 'mask', 'right')",logic.py:features
+235,"(('colors', 1, 0), 'mask', 'edge')",logic.py:features
+236,"(('colors', 1, 0), 'mask', 'depth')",logic.py:features
+237,"(('colors', 1, 0), 'mask', 'hole')",logic.py:features
+238,"(('colors', 1, 0), 'mask', 'sym_h')",logic.py:features
+239,"(('colors', 1, 0), 'mask', 'sym_v')",logic.py:features
+240,"(('colors', 1, 0), 'mask', 'center_dy')",logic.py:features
+241,"(('colors', 1, 0), 'mask', 'center_dx')",logic.py:features
+242,"(('colors', 1, 0), 'bbox', 'area')",logic.py:features
+243,"(('colors', 1, 0), 'bbox', 'height')",logic.py:features
+244,"(('colors', 1, 0), 'bbox', 'width')",logic.py:features
+245,"(('colors', 1, 0), 'bbox', 'holes')",logic.py:features
+246,"(('colors', 1, 0), 'bbox', 'shape_freq')",logic.py:features
+247,"(('colors', 1, 0), 'bbox', 'color_freq')",logic.py:features
+248,"(('colors', 1, 0), 'bbox', 'degree')",logic.py:features
+249,"(('colors', 1, 0), 'bbox', 'row_degree')",logic.py:features
+250,"(('colors', 1, 0), 'bbox', 'col_degree')",logic.py:features
+251,"(('colors', 1, 0), 'bbox', 'color_count')",logic.py:features
+252,"(('colors', 1, 0), 'bbox', 'area_rank')",logic.py:features
+253,"(('colors', 1, 0), 'bbox', 'width_rank')",logic.py:features
+254,"(('colors', 1, 0), 'bbox', 'height_rank')",logic.py:features
+255,"(('colors', 1, 0), 'bbox', 'area_max')",logic.py:features
+256,"(('colors', 1, 0), 'bbox', 'area_min')",logic.py:features
+257,"(('colors', 1, 0), 'bbox', 'top')",logic.py:features
+258,"(('colors', 1, 0), 'bbox', 'left')",logic.py:features
+259,"(('colors', 1, 0), 'bbox', 'bottom')",logic.py:features
+260,"(('colors', 1, 0), 'bbox', 'right')",logic.py:features
+261,"(('colors', 1, 0), 'bbox', 'edge')",logic.py:features
+262,"(('colors', 1, 0), 'bbox', 'depth')",logic.py:features
+263,"(('colors', 1, 0), 'bbox', 'hole')",logic.py:features
+264,"(('colors', 1, 0), 'bbox', 'sym_h')",logic.py:features
+265,"(('colors', 1, 0), 'bbox', 'sym_v')",logic.py:features
+266,"(('colors', 1, 0), 'bbox', 'center_dy')",logic.py:features
+267,"(('colors', 1, 0), 'bbox', 'center_dx')",logic.py:features
+268,"(('colors', 2, 0), 'mask', 'area')",logic.py:features
+269,"(('colors', 2, 0), 'mask', 'height')",logic.py:features
+270,"(('colors', 2, 0), 'mask', 'width')",logic.py:features
+271,"(('colors', 2, 0), 'mask', 'holes')",logic.py:features
+272,"(('colors', 2, 0), 'mask', 'shape_freq')",logic.py:features
+273,"(('colors', 2, 0), 'mask', 'color_freq')",logic.py:features
+274,"(('colors', 2, 0), 'mask', 'degree')",logic.py:features
+275,"(('colors', 2, 0), 'mask', 'row_degree')",logic.py:features
+276,"(('colors', 2, 0), 'mask', 'col_degree')",logic.py:features
+277,"(('colors', 2, 0), 'mask', 'color_count')",logic.py:features
+278,"(('colors', 2, 0), 'mask', 'area_rank')",logic.py:features
+279,"(('colors', 2, 0), 'mask', 'width_rank')",logic.py:features
+280,"(('colors', 2, 0), 'mask', 'height_rank')",logic.py:features
+281,"(('colors', 2, 0), 'mask', 'area_max')",logic.py:features
+282,"(('colors', 2, 0), 'mask', 'area_min')",logic.py:features
+283,"(('colors', 2, 0), 'mask', 'top')",logic.py:features
+284,"(('colors', 2, 0), 'mask', 'left')",logic.py:features
+285,"(('colors', 2, 0), 'mask', 'bottom')",logic.py:features
+286,"(('colors', 2, 0), 'mask', 'right')",logic.py:features
+287,"(('colors', 2, 0), 'mask', 'edge')",logic.py:features
+288,"(('colors', 2, 0), 'mask', 'depth')",logic.py:features
+289,"(('colors', 2, 0), 'mask', 'hole')",logic.py:features
+290,"(('colors', 2, 0), 'mask', 'sym_h')",logic.py:features
+291,"(('colors', 2, 0), 'mask', 'sym_v')",logic.py:features
+292,"(('colors', 2, 0), 'mask', 'center_dy')",logic.py:features
+293,"(('colors', 2, 0), 'mask', 'center_dx')",logic.py:features
+294,"(('colors', 2, 0), 'bbox', 'area')",logic.py:features
+295,"(('colors', 2, 0), 'bbox', 'height')",logic.py:features
+296,"(('colors', 2, 0), 'bbox', 'width')",logic.py:features
+297,"(('colors', 2, 0), 'bbox', 'holes')",logic.py:features
+298,"(('colors', 2, 0), 'bbox', 'shape_freq')",logic.py:features
+299,"(('colors', 2, 0), 'bbox', 'color_freq')",logic.py:features
+300,"(('colors', 2, 0), 'bbox', 'degree')",logic.py:features
+301,"(('colors', 2, 0), 'bbox', 'row_degree')",logic.py:features
+302,"(('colors', 2, 0), 'bbox', 'col_degree')",logic.py:features
+303,"(('colors', 2, 0), 'bbox', 'color_count')",logic.py:features
+304,"(('colors', 2, 0), 'bbox', 'area_rank')",logic.py:features
+305,"(('colors', 2, 0), 'bbox', 'width_rank')",logic.py:features
+306,"(('colors', 2, 0), 'bbox', 'height_rank')",logic.py:features
+307,"(('colors', 2, 0), 'bbox', 'area_max')",logic.py:features
+308,"(('colors', 2, 0), 'bbox', 'area_min')",logic.py:features
+309,"(('colors', 2, 0), 'bbox', 'top')",logic.py:features
+310,"(('colors', 2, 0), 'bbox', 'left')",logic.py:features
+311,"(('colors', 2, 0), 'bbox', 'bottom')",logic.py:features
+312,"(('colors', 2, 0), 'bbox', 'right')",logic.py:features
+313,"(('colors', 2, 0), 'bbox', 'edge')",logic.py:features
+314,"(('colors', 2, 0), 'bbox', 'depth')",logic.py:features
+315,"(('colors', 2, 0), 'bbox', 'hole')",logic.py:features
+316,"(('colors', 2, 0), 'bbox', 'sym_h')",logic.py:features
+317,"(('colors', 2, 0), 'bbox', 'sym_v')",logic.py:features
+318,"(('colors', 2, 0), 'bbox', 'center_dy')",logic.py:features
+319,"(('colors', 2, 0), 'bbox', 'center_dx')",logic.py:features
+320,"(('fg', 1, 0), 'mask', 'area')",logic.py:features
+321,"(('fg', 1, 0), 'mask', 'height')",logic.py:features
+322,"(('fg', 1, 0), 'mask', 'width')",logic.py:features
+323,"(('fg', 1, 0), 'mask', 'holes')",logic.py:features
+324,"(('fg', 1, 0), 'mask', 'shape_freq')",logic.py:features
+325,"(('fg', 1, 0), 'mask', 'color_freq')",logic.py:features
+326,"(('fg', 1, 0), 'mask', 'degree')",logic.py:features
+327,"(('fg', 1, 0), 'mask', 'row_degree')",logic.py:features
+328,"(('fg', 1, 0), 'mask', 'col_degree')",logic.py:features
+329,"(('fg', 1, 0), 'mask', 'color_count')",logic.py:features
+330,"(('fg', 1, 0), 'mask', 'area_rank')",logic.py:features
+331,"(('fg', 1, 0), 'mask', 'width_rank')",logic.py:features
+332,"(('fg', 1, 0), 'mask', 'height_rank')",logic.py:features
+333,"(('fg', 1, 0), 'mask', 'area_max')",logic.py:features
+334,"(('fg', 1, 0), 'mask', 'area_min')",logic.py:features
+335,"(('fg', 1, 0), 'mask', 'top')",logic.py:features
+336,"(('fg', 1, 0), 'mask', 'left')",logic.py:features
+337,"(('fg', 1, 0), 'mask', 'bottom')",logic.py:features
+338,"(('fg', 1, 0), 'mask', 'right')",logic.py:features
+339,"(('fg', 1, 0), 'mask', 'edge')",logic.py:features
+340,"(('fg', 1, 0), 'mask', 'depth')",logic.py:features
+341,"(('fg', 1, 0), 'mask', 'hole')",logic.py:features
+342,"(('fg', 1, 0), 'mask', 'sym_h')",logic.py:features
+343,"(('fg', 1, 0), 'mask', 'sym_v')",logic.py:features
+344,"(('fg', 1, 0), 'mask', 'center_dy')",logic.py:features
+345,"(('fg', 1, 0), 'mask', 'center_dx')",logic.py:features
+346,"(('fg', 1, 0), 'bbox', 'area')",logic.py:features
+347,"(('fg', 1, 0), 'bbox', 'height')",logic.py:features
+348,"(('fg', 1, 0), 'bbox', 'width')",logic.py:features
+349,"(('fg', 1, 0), 'bbox', 'holes')",logic.py:features
+350,"(('fg', 1, 0), 'bbox', 'shape_freq')",logic.py:features
+351,"(('fg', 1, 0), 'bbox', 'color_freq')",logic.py:features
+352,"(('fg', 1, 0), 'bbox', 'degree')",logic.py:features
+353,"(('fg', 1, 0), 'bbox', 'row_degree')",logic.py:features
+354,"(('fg', 1, 0), 'bbox', 'col_degree')",logic.py:features
+355,"(('fg', 1, 0), 'bbox', 'color_count')",logic.py:features
+356,"(('fg', 1, 0), 'bbox', 'area_rank')",logic.py:features
+357,"(('fg', 1, 0), 'bbox', 'width_rank')",logic.py:features
+358,"(('fg', 1, 0), 'bbox', 'height_rank')",logic.py:features
+359,"(('fg', 1, 0), 'bbox', 'area_max')",logic.py:features
+360,"(('fg', 1, 0), 'bbox', 'area_min')",logic.py:features
+361,"(('fg', 1, 0), 'bbox', 'top')",logic.py:features
+362,"(('fg', 1, 0), 'bbox', 'left')",logic.py:features
+363,"(('fg', 1, 0), 'bbox', 'bottom')",logic.py:features
+364,"(('fg', 1, 0), 'bbox', 'right')",logic.py:features
+365,"(('fg', 1, 0), 'bbox', 'edge')",logic.py:features
+366,"(('fg', 1, 0), 'bbox', 'depth')",logic.py:features
+367,"(('fg', 1, 0), 'bbox', 'hole')",logic.py:features
+368,"(('fg', 1, 0), 'bbox', 'sym_h')",logic.py:features
+369,"(('fg', 1, 0), 'bbox', 'sym_v')",logic.py:features
+370,"(('fg', 1, 0), 'bbox', 'center_dy')",logic.py:features
+371,"(('fg', 1, 0), 'bbox', 'center_dx')",logic.py:features
+372,"(('fg', 2, 0), 'mask', 'area')",logic.py:features
+373,"(('fg', 2, 0), 'mask', 'height')",logic.py:features
+374,"(('fg', 2, 0), 'mask', 'width')",logic.py:features
+375,"(('fg', 2, 0), 'mask', 'holes')",logic.py:features
+376,"(('fg', 2, 0), 'mask', 'shape_freq')",logic.py:features
+377,"(('fg', 2, 0), 'mask', 'color_freq')",logic.py:features
+378,"(('fg', 2, 0), 'mask', 'degree')",logic.py:features
+379,"(('fg', 2, 0), 'mask', 'row_degree')",logic.py:features
+380,"(('fg', 2, 0), 'mask', 'col_degree')",logic.py:features
+381,"(('fg', 2, 0), 'mask', 'color_count')",logic.py:features
+382,"(('fg', 2, 0), 'mask', 'area_rank')",logic.py:features
+383,"(('fg', 2, 0), 'mask', 'width_rank')",logic.py:features
+384,"(('fg', 2, 0), 'mask', 'height_rank')",logic.py:features
+385,"(('fg', 2, 0), 'mask', 'area_max')",logic.py:features
+386,"(('fg', 2, 0), 'mask', 'area_min')",logic.py:features
+387,"(('fg', 2, 0), 'mask', 'top')",logic.py:features
+388,"(('fg', 2, 0), 'mask', 'left')",logic.py:features
+389,"(('fg', 2, 0), 'mask', 'bottom')",logic.py:features
+390,"(('fg', 2, 0), 'mask', 'right')",logic.py:features
+391,"(('fg', 2, 0), 'mask', 'edge')",logic.py:features
+392,"(('fg', 2, 0), 'mask', 'depth')",logic.py:features
+393,"(('fg', 2, 0), 'mask', 'hole')",logic.py:features
+394,"(('fg', 2, 0), 'mask', 'sym_h')",logic.py:features
+395,"(('fg', 2, 0), 'mask', 'sym_v')",logic.py:features
+396,"(('fg', 2, 0), 'mask', 'center_dy')",logic.py:features
+397,"(('fg', 2, 0), 'mask', 'center_dx')",logic.py:features
+398,"(('fg', 2, 0), 'bbox', 'area')",logic.py:features
+399,"(('fg', 2, 0), 'bbox', 'height')",logic.py:features
+400,"(('fg', 2, 0), 'bbox', 'width')",logic.py:features
+401,"(('fg', 2, 0), 'bbox', 'holes')",logic.py:features
+402,"(('fg', 2, 0), 'bbox', 'shape_freq')",logic.py:features
+403,"(('fg', 2, 0), 'bbox', 'color_freq')",logic.py:features
+404,"(('fg', 2, 0), 'bbox', 'degree')",logic.py:features
+405,"(('fg', 2, 0), 'bbox', 'row_degree')",logic.py:features
+406,"(('fg', 2, 0), 'bbox', 'col_degree')",logic.py:features
+407,"(('fg', 2, 0), 'bbox', 'color_count')",logic.py:features
+408,"(('fg', 2, 0), 'bbox', 'area_rank')",logic.py:features
+409,"(('fg', 2, 0), 'bbox', 'width_rank')",logic.py:features
+410,"(('fg', 2, 0), 'bbox', 'height_rank')",logic.py:features
+411,"(('fg', 2, 0), 'bbox', 'area_max')",logic.py:features
+412,"(('fg', 2, 0), 'bbox', 'area_min')",logic.py:features
+413,"(('fg', 2, 0), 'bbox', 'top')",logic.py:features
+414,"(('fg', 2, 0), 'bbox', 'left')",logic.py:features
+415,"(('fg', 2, 0), 'bbox', 'bottom')",logic.py:features
+416,"(('fg', 2, 0), 'bbox', 'right')",logic.py:features
+417,"(('fg', 2, 0), 'bbox', 'edge')",logic.py:features
+418,"(('fg', 2, 0), 'bbox', 'depth')",logic.py:features
+419,"(('fg', 2, 0), 'bbox', 'hole')",logic.py:features
+420,"(('fg', 2, 0), 'bbox', 'sym_h')",logic.py:features
+421,"(('fg', 2, 0), 'bbox', 'sym_v')",logic.py:features
+422,"(('fg', 2, 0), 'bbox', 'center_dy')",logic.py:features
+423,"(('fg', 2, 0), 'bbox', 'center_dx')",logic.py:features
+424,"(('color_groups', 1, 0), 'mask', 'area')",logic.py:features
+425,"(('color_groups', 1, 0), 'mask', 'height')",logic.py:features
+426,"(('color_groups', 1, 0), 'mask', 'width')",logic.py:features
+427,"(('color_groups', 1, 0), 'mask', 'holes')",logic.py:features
+428,"(('color_groups', 1, 0), 'mask', 'shape_freq')",logic.py:features
+429,"(('color_groups', 1, 0), 'mask', 'color_freq')",logic.py:features
+430,"(('color_groups', 1, 0), 'mask', 'degree')",logic.py:features
+431,"(('color_groups', 1, 0), 'mask', 'row_degree')",logic.py:features
+432,"(('color_groups', 1, 0), 'mask', 'col_degree')",logic.py:features
+433,"(('color_groups', 1, 0), 'mask', 'color_count')",logic.py:features
+434,"(('color_groups', 1, 0), 'mask', 'area_rank')",logic.py:features
+435,"(('color_groups', 1, 0), 'mask', 'width_rank')",logic.py:features
+436,"(('color_groups', 1, 0), 'mask', 'height_rank')",logic.py:features
+437,"(('color_groups', 1, 0), 'mask', 'area_max')",logic.py:features
+438,"(('color_groups', 1, 0), 'mask', 'area_min')",logic.py:features
+439,"(('color_groups', 1, 0), 'mask', 'top')",logic.py:features
+440,"(('color_groups', 1, 0), 'mask', 'left')",logic.py:features
+441,"(('color_groups', 1, 0), 'mask', 'bottom')",logic.py:features
+442,"(('color_groups', 1, 0), 'mask', 'right')",logic.py:features
+443,"(('color_groups', 1, 0), 'mask', 'edge')",logic.py:features
+444,"(('color_groups', 1, 0), 'mask', 'depth')",logic.py:features
+445,"(('color_groups', 1, 0), 'mask', 'hole')",logic.py:features
+446,"(('color_groups', 1, 0), 'mask', 'sym_h')",logic.py:features
+447,"(('color_groups', 1, 0), 'mask', 'sym_v')",logic.py:features
+448,"(('color_groups', 1, 0), 'mask', 'center_dy')",logic.py:features
+449,"(('color_groups', 1, 0), 'mask', 'center_dx')",logic.py:features
+450,"(('color_groups', 1, 0), 'bbox', 'area')",logic.py:features
+451,"(('color_groups', 1, 0), 'bbox', 'height')",logic.py:features
+452,"(('color_groups', 1, 0), 'bbox', 'width')",logic.py:features
+453,"(('color_groups', 1, 0), 'bbox', 'holes')",logic.py:features
+454,"(('color_groups', 1, 0), 'bbox', 'shape_freq')",logic.py:features
+455,"(('color_groups', 1, 0), 'bbox', 'color_freq')",logic.py:features
+456,"(('color_groups', 1, 0), 'bbox', 'degree')",logic.py:features
+457,"(('color_groups', 1, 0), 'bbox', 'row_degree')",logic.py:features
+458,"(('color_groups', 1, 0), 'bbox', 'col_degree')",logic.py:features
+459,"(('color_groups', 1, 0), 'bbox', 'color_count')",logic.py:features
+460,"(('color_groups', 1, 0), 'bbox', 'area_rank')",logic.py:features
+461,"(('color_groups', 1, 0), 'bbox', 'width_rank')",logic.py:features
+462,"(('color_groups', 1, 0), 'bbox', 'height_rank')",logic.py:features
+463,"(('color_groups', 1, 0), 'bbox', 'area_max')",logic.py:features
+464,"(('color_groups', 1, 0), 'bbox', 'area_min')",logic.py:features
+465,"(('color_groups', 1, 0), 'bbox', 'top')",logic.py:features
+466,"(('color_groups', 1, 0), 'bbox', 'left')",logic.py:features
+467,"(('color_groups', 1, 0), 'bbox', 'bottom')",logic.py:features
+468,"(('color_groups', 1, 0), 'bbox', 'right')",logic.py:features
+469,"(('color_groups', 1, 0), 'bbox', 'edge')",logic.py:features
+470,"(('color_groups', 1, 0), 'bbox', 'depth')",logic.py:features
+471,"(('color_groups', 1, 0), 'bbox', 'hole')",logic.py:features
+472,"(('color_groups', 1, 0), 'bbox', 'sym_h')",logic.py:features
+473,"(('color_groups', 1, 0), 'bbox', 'sym_v')",logic.py:features
+474,"(('color_groups', 1, 0), 'bbox', 'center_dy')",logic.py:features
+475,"(('color_groups', 1, 0), 'bbox', 'center_dx')",logic.py:features

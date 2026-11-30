@@ -1,0 +1,26 @@
+{
+  "original_fields": 20,
+  "new_fields": 24,
+  "field_families": 44,
+  "original_configurations": 13440,
+  "pilot_configurations": 1148,
+  "expanded_field_configurations": 104720,
+  "object_partitions": 42,
+  "object_properties": 20,
+  "object_selectors": 45,
+  "object_transforms_excluding_identity": 10,
+  "primitive_expressions": 7609,
+  "unique_primitive_tuples": 7609,
+  "primitive_types": {
+    "field": 574,
+    "obj": 6930,
+    "rel": 105
+  },
+  "logic_feature_keys_example": 475,
+  "functional_generator_keys_example": 57,
+  "region_feature_keys_example": 58,
+  "all_python_files": 25,
+  "all_function_definitions": 212,
+  "static_import_closure_files": 20,
+  "static_import_closure_functions": 193
+}

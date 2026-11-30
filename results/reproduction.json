@@ -1,0 +1,83 @@
+{
+  "split": "evaluation",
+  "tasks": 400,
+  "full_split": true,
+  "workers": 4,
+  "top1": 73,
+  "top2": 79,
+  "oracle": 81,
+  "fallback_only": 291,
+  "query_grids": 419,
+  "grid_top1": 77,
+  "grid_top2": 83,
+  "errors": 0,
+  "wall_seconds": 733.8947844749999,
+  "latency": {
+    "min": 0.32322297300004266,
+    "median": 5.581968272500035,
+    "p90": 14.379041662899976,
+    "p95": 18.91870002439998,
+    "p99": 34.735574922069986,
+    "max": 44.60340980800004,
+    "mean": 7.212032678465002,
+    "total": 2884.813071386001
+  },
+  "cpu": {
+    "min": 0.3232184490000236,
+    "median": 5.576063882500023,
+    "p90": 14.36896016460001,
+    "p95": 18.90813036794997,
+    "p99": 34.703315446429976,
+    "max": 44.574140288000024,
+    "mean": 7.208457538887498,
+    "total": 2883.3830155549995
+  },
+  "peak_worker_rss_mib": 174.2578125,
+  "environment": {
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "visible_logical_cpus": 9
+  },
+  "model_sha256": {
+    "advanced.py": "7dd4d64aaeb5fb19a193f6a2c3cd2b3b1851bf3d8d16dc99487d7db450b2e4ee",
+    "algebra.py": "bf715ca96934b9ca13f6a9b3e1ad9470cf2e01bdb8d9e2a723d9a9148f4c3e50",
+    "base.py": "11f8ff19c57cbdddcf116599314e455f93d6ec93dc2d309c6699b2ce63393fc7",
+    "compose.py": "1754119476744db10ec65ddd10930dae812ccb6cbcfe3e00b7f5ed696ffda084",
+    "functional.py": "632b66e7aafc31e3c32d3845056d6ee22c81f2ab40e1bda7f2ddf76eea46867c",
+    "general.py": "fd4ae50efe6cf09fd81f4f311547b5f1aa513e87617a941e473c91c1dbc713ba",
+    "higher.py": "691cf3a1f8713d12d9c55f96d6f1b141f0e0f7b6acc38639244ddcfb385ece4a",
+    "induction.py": "48c1ff4f1cac6c96f32ee85fae2f4b25acab4cb00e5ff8dd4ffa147fe90d7009",
+    "kernel.py": "b8c6bb278be9841d96cf259300ae26a2da646e93c72373a3cac7888bf334f0bf",
+    "learned.py": "04d63830a3be6079611432976ba5aa71684d7f5d4121e4b7b53f4b9ba196ea88",
+    "logic.py": "2f0e25b5d20370d9e9f0deb59c2b59d21d256b1b21f0e6035aaa31298a869af1",
+    "matching.py": "e4f39079e6543f4e244c6c50becade60fb189a5cf07851714c13631fc8434b1a",
+    "morphisms.py": "0144ee49a865633c75bfbcf057d9320d8760d861c8449da56847e3b0b80f6273",
+    "multicolor.py": "e987c902dc8b5db7b6b1a9dd28f76305b547837021072078721ba503b3b4a17a",
+    "predict_v4.py": "16419d9199c5269ada7912686517afe357db9be144d3ecf5400730b80a4887c1",
+    "predict_v5.py": "effa3902d147003a7dba96e0dacf107e44aa54dddf0c028cf6ad13935c2435cb",
+    "predict_v6.py": "209c2750a3960506bb02898952eb93a5ed45981940cc5f5e34e083a63eec3278",
+    "region.py": "6f189024c19e79079bf72c96f3cd7b1886c7544fd453de90c8d0c6fa33f7e975",
+    "relations.py": "fcc48bf24f1ffbd6f9f21318bd046e120edec5ad97013a3c8da812aa2b110a2b",
+    "rewrite.py": "c121eadaeb6db90f6cebb52fe0055353a295d00a37f9e1231092bf168ec66545",
+    "run_train.py": "798f00239070675e71c715a8082df2ef4309f7a4881271b88414f23aa0690cce",
+    "search.py": "dfabb29b467379a22a927160f8d18286b7ed1cc8cffa994e06f2de9196ba6c93",
+    "smoke_v6.py": "142b94aa1cc036eda84107d993beba5b9bb403c25f33c7e7aa6a223d34e4fa98",
+    "stencil.py": "942c9bc6577eb17c31304d1a812a66f325a8653d9208ca1cdd354922ee2e8288",
+    "structural.py": "4630835ba60a1b8ea5589f9cf64a19c69b70df0a3e550461c1bc68a125fb6878"
+  },
+  "command": "python model/benchmark.py --split evaluation --workers 4",
+  "archived_candidate_names_costs_and_grids_matched": 400,
+  "diagnostic_metadata_differences": [
+    {
+      "task": "60c09cac",
+      "field": "log_votes",
+      "archived": 1.0986122886681098,
+      "fresh": 1.0986122886681096
+    }
+  ],
+  "scope": "Fresh prepublication run using the original prepared snapshot. The published v0.6 import closure and task bytes match it exactly. The published benchmark wrapper verifies the deployable closure against the archived digests."
+}

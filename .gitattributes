@@ -1,0 +1,4 @@
+/model/frozen/* -text
+/results/archived/public_v06/* -text
+/data/ARC_DATA_LICENSE -text
+/data/ARC_DATA_README.md -text

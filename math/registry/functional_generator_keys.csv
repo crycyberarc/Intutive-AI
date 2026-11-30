@@ -1,0 +1,58 @@
+id,key,source
+1,"('literal', 0)",functional.py:generators
+2,"('literal', 1)",functional.py:generators
+3,"('literal', 2)",functional.py:generators
+4,"('literal', 3)",functional.py:generators
+5,"('literal', 4)",functional.py:generators
+6,"('literal', 5)",functional.py:generators
+7,"('literal', 6)",functional.py:generators
+8,"('literal', 7)",functional.py:generators
+9,"('literal', 8)",functional.py:generators
+10,"('literal', 9)",functional.py:generators
+11,"('role', 'bg')",functional.py:generators
+12,"('role', 'rare')",functional.py:generators
+13,"('role', 'common')",functional.py:generators
+14,"('shift', 0, 1, 1)",functional.py:generators
+15,"('shift', 0, 1, 2)",functional.py:generators
+16,"('shift', 0, 1, 3)",functional.py:generators
+17,"('ray', 0, 1)",functional.py:generators
+18,"('shift', 0, -1, 1)",functional.py:generators
+19,"('shift', 0, -1, 2)",functional.py:generators
+20,"('shift', 0, -1, 3)",functional.py:generators
+21,"('ray', 0, -1)",functional.py:generators
+22,"('shift', 1, 0, 1)",functional.py:generators
+23,"('shift', 1, 0, 2)",functional.py:generators
+24,"('shift', 1, 0, 3)",functional.py:generators
+25,"('ray', 1, 0)",functional.py:generators
+26,"('shift', -1, 0, 1)",functional.py:generators
+27,"('shift', -1, 0, 2)",functional.py:generators
+28,"('shift', -1, 0, 3)",functional.py:generators
+29,"('ray', -1, 0)",functional.py:generators
+30,"('shift', 1, 1, 1)",functional.py:generators
+31,"('shift', 1, 1, 2)",functional.py:generators
+32,"('shift', 1, 1, 3)",functional.py:generators
+33,"('ray', 1, 1)",functional.py:generators
+34,"('shift', -1, -1, 1)",functional.py:generators
+35,"('shift', -1, -1, 2)",functional.py:generators
+36,"('shift', -1, -1, 3)",functional.py:generators
+37,"('ray', -1, -1)",functional.py:generators
+38,"('shift', 1, -1, 1)",functional.py:generators
+39,"('shift', 1, -1, 2)",functional.py:generators
+40,"('shift', 1, -1, 3)",functional.py:generators
+41,"('ray', 1, -1)",functional.py:generators
+42,"('shift', -1, 1, 1)",functional.py:generators
+43,"('shift', -1, 1, 2)",functional.py:generators
+44,"('shift', -1, 1, 3)",functional.py:generators
+45,"('ray', -1, 1)",functional.py:generators
+46,"('reflection', 0)",functional.py:generators
+47,"('reflection', 1)",functional.py:generators
+48,"('reflection', 2)",functional.py:generators
+49,"('transpose',)",functional.py:generators
+50,"('nearest_fg', 'taxicab')",functional.py:generators
+51,"('nearest_fg', 'chessboard')",functional.py:generators
+52,"('first', 0)",functional.py:generators
+53,"('last', 0)",functional.py:generators
+54,"('dominant', 0)",functional.py:generators
+55,"('first', 1)",functional.py:generators
+56,"('last', 1)",functional.py:generators
+57,"('dominant', 1)",functional.py:generators

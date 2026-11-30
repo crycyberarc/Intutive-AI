@@ -1,0 +1,59 @@
+id,key,source
+1,'fg',region.py:properties
+2,'bg',region.py:properties
+3,'height',region.py:properties
+4,'width',region.py:properties
+5,'palette',region.py:properties
+6,'dominant',region.py:properties
+7,'fgcolor',region.py:properties
+8,'rarecolor',region.py:properties
+9,'distinct_fg',region.py:properties
+10,'components4',region.py:properties
+11,'components8',region.py:properties
+12,'holes',region.py:properties
+13,'sym_h',region.py:properties
+14,'sym_v',region.py:properties
+15,'rot180',region.py:properties
+16,'center',region.py:properties
+17,'top_left',region.py:properties
+18,'bottom_right',region.py:properties
+19,'fgparity',region.py:properties
+20,"('count', 0)",region.py:properties
+21,"('present', 0)",region.py:properties
+22,"('count', 1)",region.py:properties
+23,"('present', 1)",region.py:properties
+24,"('count', 2)",region.py:properties
+25,"('present', 2)",region.py:properties
+26,"('count', 3)",region.py:properties
+27,"('present', 3)",region.py:properties
+28,"('count', 4)",region.py:properties
+29,"('present', 4)",region.py:properties
+30,"('count', 5)",region.py:properties
+31,"('present', 5)",region.py:properties
+32,"('count', 6)",region.py:properties
+33,"('present', 6)",region.py:properties
+34,"('count', 7)",region.py:properties
+35,"('present', 7)",region.py:properties
+36,"('count', 8)",region.py:properties
+37,"('present', 8)",region.py:properties
+38,"('count', 9)",region.py:properties
+39,"('present', 9)",region.py:properties
+40,'shape_freq',region.py:properties
+41,'palette_freq',region.py:properties
+42,'row',region.py:properties
+43,'col',region.py:properties
+44,"('fg', 'rank')",region.py:properties
+45,"('fg', 'min')",region.py:properties
+46,"('fg', 'max')",region.py:properties
+47,"('distinct_fg', 'rank')",region.py:properties
+48,"('distinct_fg', 'min')",region.py:properties
+49,"('distinct_fg', 'max')",region.py:properties
+50,"('components4', 'rank')",region.py:properties
+51,"('components4', 'min')",region.py:properties
+52,"('components4', 'max')",region.py:properties
+53,"('components8', 'rank')",region.py:properties
+54,"('components8', 'min')",region.py:properties
+55,"('components8', 'max')",region.py:properties
+56,"('holes', 'rank')",region.py:properties
+57,"('holes', 'min')",region.py:properties
+58,"('holes', 'max')",region.py:properties
